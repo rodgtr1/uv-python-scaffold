@@ -1,3 +1,5 @@
+![uvmk-uv-python-scaffolding-thumb](https://github.com/user-attachments/assets/71c29aa5-7348-425d-ba7b-7947e626b542)
+
 # uvmk (uv make-python scaffold)
 
 `uvmk` is a tiny global CLI that scaffolds a new Python project using `uv`:
